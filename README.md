@@ -1,0 +1,2 @@
+# jyotish app
+kudali predictions
